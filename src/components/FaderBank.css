@@ -1,0 +1,5 @@
+.fader-bank {
+    width: 500px;
+    height: 100px;
+    border: 3px solid var(--border-dark-gray);
+}
