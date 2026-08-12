@@ -1,10 +1,8 @@
 import './NavSidebar.css'
-function NavSidebar() {    
+export default function NavSidebar() {    
     return (
         <nav className="nav-sidebar">
-            <section className="logo">Logo</section>
+
         </nav>
     );
 }
-
-export default NavSidebar;
