@@ -1,0 +1,10 @@
+.compressor {
+    background-color: var(--border-dark-gray);
+    color: var(--text-light);
+    height: 100%;
+    border-right: 3px groove gray;
+    border-bottom: 3px groove gray;
+    box-sizing: border-box;
+    align-content: center;
+    text-align: center;
+}
