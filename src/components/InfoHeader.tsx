@@ -1,12 +1,16 @@
 import './InfoHeader.css'
-function InfoHeader() {    
+export default function InfoHeader() {    
     return (
         <nav className="info-header">
-            <div className="logo"></div>
-            
-            <section></section>
+                <p>Connected | Simulator</p>
+
+                <p>Latency: 0ms</p>
+
+                <p>Layout: Engineer</p>
+
+                <p>Scene: Default</p>
+
+                <p>Main LR</p>
         </nav>
     );
 }
-
-export default InfoHeader;

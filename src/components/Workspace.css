@@ -1,0 +1,35 @@
+.workspace {
+    display: grid;
+    grid-template-rows: 1fr 1fr 2fr;
+    grid-template-columns: repeat(10, 1fr) 2fr;
+    grid-template-areas:
+    "sc sc sc sc eq eq eq eq eq c  c  c"
+    "sc sc sc sc g  g  g  g  g  c  c  c"
+    "fb fb fb fb fb fb fb fb fb mc mc mc";
+
+    height: 100%;
+}
+
+.ws-faderbank {
+    grid-area: fb;
+}
+
+.ws-selectedchannel {
+    grid-area: sc;
+}
+
+.ws-masterchannel {
+    grid-area: mc;
+}
+
+.ws-compressor {
+    grid-area: c;
+}
+
+.ws-gate {
+    grid-area: g;
+}
+
+.ws-equalizer {
+    grid-area: eq;
+}

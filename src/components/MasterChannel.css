@@ -1,5 +1,10 @@
 .master-channel {
-    width: 50px;
-    height: 100px;
-    border: 3px solid var(--border-dark-gray);
+    background-color: var(--border-dark-gray);
+    color: var(--text-light);
+    height: 100%;
+    border-right: 3px groove gray;
+    border-bottom: 3px groove gray;
+    box-sizing: border-box;
+    align-content: center;
+    text-align: center;
 }

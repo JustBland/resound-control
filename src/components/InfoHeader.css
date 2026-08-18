@@ -1,11 +1,10 @@
 .info-header {
     background-color: var(--bgcolor-light-blue);
     color: var(--text-dark);
-    width: 100%;
     height: 26px;
     padding: 10px 10px;
     display: flex;
-    justify-content: center;
+    justify-content: end;
     align-items: center;
-    position: absolute;
+    gap: 4rem
 }

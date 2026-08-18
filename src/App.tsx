@@ -6,15 +6,17 @@ import './App.css'
 
 const root = createRoot(document.getElementById('root')!)
 root.render(
-    <div className="app-shell">
-        <NavSidebar />
+    <div className="app-container">
+        <div className="app-sidebar">
+            <NavSidebar />
+        </div>
 
-        <div className="app-content">
+        <div className="app-header">
             <InfoHeader />
+        </div>
 
-            <div className="workspace">
-                <Workspace />
-            </div>
+        <div className="app-workspace">
+            <Workspace />
         </div>
     </div>
 )
