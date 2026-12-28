@@ -35,7 +35,7 @@ body,
 .app-container {
     display: grid;
     grid-template-columns: max-content auto;
-    grid-template-rows: 2.89rem auto;
+    grid-template-rows: 4.5rem 100%;
     grid-template-areas:
         "sidebar header"
         "sidebar workspace";

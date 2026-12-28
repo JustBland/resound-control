@@ -1,9 +1,9 @@
 .nav-sidebar {
     background-color: var(--bgcolor-dark-blue);
     color: var(--text-light);
-    width: 62px;
+    width: 4rem;
     height: 100%;
-    padding: 10px 10px;
+    padding: 0.75rem 0.75rem;
     display: flex;
     flex-direction: column;
     justify-content: start;
